@@ -1,0 +1,53 @@
+.block{
+    display: block;
+    background-color: aqua;
+    margin-left:10px;
+    margin: 20px;
+   
+}
+.inline
+{
+display: inline;
+background-color:purple;
+border-style: dashed;
+
+
+}
+.inlines{
+    
+    display:inline-block;
+    height: 100px;
+    width: 100px;
+}
+.class{
+    display: none;
+}
+.flex{
+      display:flex;
+   flex-direction: row;
+   
+}
+button:hover
+{
+color: blue;
+}
+DIV:hover{
+    color: blueviolet;
+    transform: scale(1.1,2.2);
+    transform: rotate(36deg);
+}
+.d{
+    display: grid;
+    color: aqua;
+    grid-template-columns:1fr 1fr ;
+    gap: 10px;
+
+
+
+}
+.e{
+
+    text-align: center;
+    background-color: blueviolet;
+
+}
